@@ -8,7 +8,7 @@
 ### My favourite things:
 
 - [modrinth/code](https://github.com/Modrinth/code), the monorepo which contains all the code which powers [Modrinth](https://modrinth.com)
-- [SkinShuffle](https://github.com/IMB11/SkinShuffle), a Minecraft mod that allows players to change, store and customise their skin in-game. Used by millions across the world including popular YouTube & Twitch creators!
+- [JavaEditionMods](https://github.com/IMB1-Mods/JavaEditionMods), my Minecraft mods! Which have been downloaded over 75 million times!
 - [Fabric Documentation](https://docs.fabricmc.net), I was an early contributor to the FabricMC's (a mod loader for minecraft) documentation, you might see a few guides written by me!
 
 ### Contact me:
